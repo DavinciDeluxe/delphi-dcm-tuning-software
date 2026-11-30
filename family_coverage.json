@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/delphi-dcm-tuning-software",
     "https://www.aesoftech.eu/delphi-dcm-tuning-software"
   ],
-  "matched_variants_count": 169,
+  "matched_variants_count": 181,
   "brands": {
     "PEUGEOT": [
       "DCM3.4",
@@ -74,6 +74,12 @@
       "DCM7.1F"
     ],
     "GREAT WALL": [
+      "DCM3.7"
+    ],
+    "GWM": [
+      "DCM3.7"
+    ],
+    "HAVAL": [
       "DCM3.7"
     ],
     "CUPRA": [
@@ -138,6 +144,12 @@
       "DCM3.2",
       "DCM3.7",
       "DCM3.7AP",
+      "DCM6.2"
+    ],
+    "GENESIS": [
+      "DCM1.2",
+      "DCM3.2",
+      "DCM3.7",
       "DCM6.2"
     ],
     "INFINITI": [
@@ -232,7 +244,15 @@
       "DCM3.2",
       "DCM3.7",
       "DCM6.2",
-      "DCM6.2 AP",
+      "DCM6.2AP",
+      "DCM6.X"
+    ],
+    "KGM": [
+      "DCM3.1",
+      "DCM3.2",
+      "DCM3.7",
+      "DCM6.2",
+      "DCM6.2AP",
       "DCM6.X"
     ],
     "SUZUKI": [
