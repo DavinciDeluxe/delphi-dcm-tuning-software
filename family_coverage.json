@@ -177,6 +177,9 @@
       "DCM6.2",
       "DCM7.1"
     ],
+    "MAHINDRA": [
+      "DCM2.5"
+    ],
     "MAZDA": [
       "DCMC"
     ],
@@ -197,9 +200,6 @@
       "DCM3.5",
       "DCM3.X",
       "DCM6.2"
-    ],
-    "MAHINDRA": [
-      "DCM2.5"
     ],
     "NISSAN": [
       "DCM3.4",
